@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём мамы!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffe0ec, #fff5f8);
+    color: #934765;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 40px #d98eaa55;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.flowers {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #d45d8b;
+}
+
+.photo {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+button {
+    background: #e879a2;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c94d7d;
+    transform: scale(1.05);
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 15px;
+    animation: appear 0.8s ease;
+}
+
+footer {
+    margin-top: 30px;
+    color: #c17a96;
+}
+
+@media(max-width: 500px) {
+    h1 {
+        font-size: 32px;
+    }
+    h2 {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="flowers">🌸 💗 🌷</div>
+
+    <h1>С Днём мамы!</h1>
+
+    <img class="photo"
+    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1000"
+    alt="Красивые цветы">
+
+    <h2>Самой лучшей маме ❤️</h2>
+
+    <p>
+        Мамочка, поздравляю тебя с праздником!
+        Спасибо за твою любовь, заботу,
+        поддержку и доброту.
+    </p>
+
+    <p>
+        Желаю тебе счастья, здоровья,
+        улыбок и исполнения всех желаний!
+    </p>
+
+    <button onclick="showMessage()">
+        Нажми на меня 💌
+    </button>
+
+    <div id="message">
+        <h2>Я тебя очень люблю! ❤️</h2>
+        <p>
+            Ты самая замечательная мама на свете!
+            Спасибо за всё, что ты делаешь.
+            Пусть каждый день будет наполнен
+            счастьем и радостью! 🌹
+        </p>
+    </div>
+
+    <footer>
+        Сделано с любовью ❤️
+    </footer>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
